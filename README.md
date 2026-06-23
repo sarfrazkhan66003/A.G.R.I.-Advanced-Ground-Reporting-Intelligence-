@@ -34,7 +34,7 @@
 
 **A.G.R.I. (Advanced Ground Reporting Intelligence)** is a final-year major engineering project designed to bridge the gap between traditional farming practices and modern smart agriculture. The system combines **IoT sensors**, a **Machine Learning prediction engine**, and a **custom-built API** to continuously monitor field conditions and deliver actionable insights to farmers in real time.
 
-This project was developed as part of our **B.E./B.Tech Major Project (Part 2)**, building upon the foundation laid in our **Major Project Part 1**. All design documents, reports, and presentations from both phases are included in this repository.
+This project was developed as part of our **B.Tech Major Project**. All design documents, reports, and presentations from both phases are included in this repository.
 
 ---
 
@@ -210,11 +210,11 @@ A.G.R.I.-Advanced-Ground-Reporting-Intelligence-/
 | Name | Role |
 |---|---|
 | **Mohammad Sarfraz Khan** | Project Lead, Machine Learning & API Development |
-| *Nabeel Ahmed* | *Generative AI & IOT Development* |
-| *Piyush Yadav* | *Backend* |
-| *Priyanshu Namdev* | *Documents & Research* |
+| **Nabeel Ahmed** | *Generative AI & IOT Development* |
+| **Piyush Yadav** | *Backend* |
+| **Priyanshu Namdev** | *Documents & Research* |
 
-**Guided by:** *Project Guide  Ravindra Tanvar (HOD of AIDS)*
+**Guided by:** **Project Guide  Ravindra Tanvar (HOD of AIDS)**
 
 ---
 
