@@ -214,7 +214,7 @@ A.G.R.I.-Advanced-Ground-Reporting-Intelligence-/
 | *Piyush Yadav* | *Backend* |
 | *Priyanshu Namdev* | *Documents & Research* |
 
-**Guided by:** *Project Guide / Faculty Mentor Name*
+**Guided by:** *Project Guide  Ravindra Tanvar (HOD of AIDS)*
 
 ---
 
